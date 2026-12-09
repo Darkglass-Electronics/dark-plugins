@@ -28,7 +28,11 @@
 		foaf:mbox <mailto:contact@darkglass.com> ;
 	] ;
 	doap:license <http://spdx.org/licenses/LGPL-2.0-or-later.html> ;
-	lv2:optionalFeature lv2:hardRTCapable , 
+
+	lv2:minorVersion 0 ;
+	lv2:microVersion 0 ;
+
+	lv2:optionalFeature lv2:hardRTCapable ,
                         <http://www.darkglass.com/lv2/ns/lv2ext/control-port-state-update> ;
 	lv2:requiredFeature lv2:inPlaceBroken ;
 	lv2:port [
@@ -139,13 +143,13 @@
 		units:unit units:degree ;
 	] .
 
-<urn:darkglass:dark-phaser#stereo#audiogroup>
+<urn:darkglass:dark-phaser#stereo-audiogroup>
 	a pg:StereoGroup, pg:Group ;
 	lv2:symbol "audio" ;
 	lv2:name "Audio" .
 
 <urn:darkglass:dark-phaser#stereo>
-	a lv2:Plugin , lv2:ModulatorPlugin ;
+	a lv2:Plugin , lv2:ModulatorPlugin, dg:ModulationBlock ;
 	dg:abbreviation "PHA" ;
 	doap:name "Pharos Phaser" ;
 	doap:developer [
@@ -158,6 +162,10 @@
 		foaf:mbox <mailto:contact@darkglass.com> ;
 	] ;
 	doap:license <http://spdx.org/licenses/LGPL-2.0-or-later.html> ;
+
+	lv2:minorVersion 0 ;
+	lv2:microVersion 0 ;
+
 	lv2:optionalFeature lv2:hardRTCapable ;
 	lv2:requiredFeature lv2:inPlaceBroken ;
 	lv2:port [
@@ -166,28 +174,28 @@
 		lv2:symbol "input1" ;
 		lv2:name "Input 1" ;
 		lv2:designation pg:left ;
-		pg:group <urn:darkglass:dark-phaser#stereo>
+		pg:group <urn:darkglass:dark-phaser#stereo-audiogroup>
 	] , [
 		a lv2:AudioPort, lv2:InputPort ;
 		lv2:index 1 ;
 		lv2:symbol "input2" ;
 		lv2:name "Input 2" ;
 		lv2:designation pg:right ;
-		pg:group <urn:darkglass:dark-phaser#stereo>
+		pg:group <urn:darkglass:dark-phaser#stereo-audiogroup>
 	] , [
 		a lv2:AudioPort, lv2:OutputPort ;
 		lv2:index 2 ;
 		lv2:symbol "output1" ;
 		lv2:name "Output 1" ;
 		lv2:designation pg:left ;
-		pg:group <urn:darkglass:dark-phaser#stereo>
+		pg:group <urn:darkglass:dark-phaser#stereo-audiogroup>
 	] , [
 		a lv2:AudioPort, lv2:OutputPort ;
 		lv2:index 3 ;
 		lv2:symbol "output2" ;
 		lv2:name "Output2" ;
 		lv2:designation pg:right ;
-		pg:group <urn:darkglass:dark-phaser#stereo>
+		pg:group <urn:darkglass:dark-phaser#stereo-audiogroup>
 	], [
 		a lv2:InputPort, lv2:ControlPort ;
 		lv2:index 4 ;

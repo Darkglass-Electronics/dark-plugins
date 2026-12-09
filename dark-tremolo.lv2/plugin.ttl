@@ -28,7 +28,11 @@
 		foaf:mbox <mailto:contact@darkglass.com> ;
 	] ;
 	doap:license <http://spdx.org/licenses/ISC.html> ;
-	lv2:optionalFeature lv2:hardRTCapable , 
+
+	lv2:minorVersion 0 ;
+	lv2:microVersion 0 ;
+
+	lv2:optionalFeature lv2:hardRTCapable ,
                         <http://www.darkglass.com/lv2/ns/lv2ext/control-port-state-update> ;
 	lv2:port [
 		a lv2:AudioPort, lv2:InputPort ;
@@ -108,13 +112,13 @@
 		units:unit units:degree ;
 	] .
 
-<urn:darkglass:dark-tremolo#stereo#audiogroup>
+<urn:darkglass:dark-tremolo#stereo-audiogroup>
 	a pg:StereoGroup, pg:Group ;
 	lv2:symbol "audio" ;
 	lv2:name "Audio" .
 
 <urn:darkglass:dark-tremolo#stereo>
-	a lv2:Plugin , lv2:ModulatorPlugin ;
+	a lv2:Plugin , lv2:ModulatorPlugin, dg:ModulationBlock ;
 	dg:abbreviation "TRE" ;
 	doap:name "Tremora Tremolo" ;
 	doap:developer [
@@ -127,6 +131,10 @@
 		foaf:mbox <mailto:contact@darkglass.com> ;
 	] ;
 	doap:license <http://spdx.org/licenses/ISC.html> ;
+
+	lv2:minorVersion 0 ;
+	lv2:microVersion 0 ;
+
 	lv2:optionalFeature lv2:hardRTCapable ;
 	lv2:port [
 		a lv2:AudioPort, lv2:InputPort ;
@@ -134,28 +142,28 @@
 		lv2:symbol "input1" ;
 		lv2:name "Input 1" ;
 		lv2:designation pg:left ;
-		pg:group <urn:darkglass:dark-tremolo#stereo#audiogroup>
+		pg:group <urn:darkglass:dark-tremolo#stereo-audiogroup>
 	] , [
 		a lv2:AudioPort, lv2:InputPort ;
 		lv2:index 1 ;
 		lv2:symbol "input2" ;
 		lv2:name "Input 2" ;
 		lv2:designation pg:right ;
-		pg:group <urn:darkglass:dark-tremolo#stereo#audiogroup>
+		pg:group <urn:darkglass:dark-tremolo#stereo-audiogroup>
 	] , [
 		a lv2:AudioPort, lv2:OutputPort ;
 		lv2:index 2 ;
 		lv2:symbol "output1" ;
 		lv2:name "Output 1" ;
 		lv2:designation pg:left ;
-		pg:group <urn:darkglass:dark-tremolo#stereo#audiogroup>
+		pg:group <urn:darkglass:dark-tremolo#stereo-audiogroup>
 	] , [
 		a lv2:AudioPort, lv2:OutputPort ;
 		lv2:index 3 ;
 		lv2:symbol "output2" ;
 		lv2:name "Output2" ;
 		lv2:designation pg:right ;
-		pg:group <urn:darkglass:dark-tremolo#stereo#audiogroup>
+		pg:group <urn:darkglass:dark-tremolo#stereo-audiogroup>
 	], [
 		a lv2:InputPort, lv2:ControlPort ;
 		lv2:index 4 ;
