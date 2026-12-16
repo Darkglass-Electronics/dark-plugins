@@ -16,6 +16,8 @@
 
 <urn:darkglass:dark-phaser>
 	a lv2:Plugin , lv2:ModulatorPlugin , dg:ModulationBlock ;
+	dg:blockImageOn <artwork/dark-phaser_on.png> ;
+	dg:blockImageOff <artwork/dark-phaser_off.png> ;
 	dg:abbreviation "PHA" ;
 	doap:name "Pharos Phaser" ;
 	doap:developer [
@@ -150,6 +152,8 @@
 
 <urn:darkglass:dark-phaser#stereo>
 	a lv2:Plugin , lv2:ModulatorPlugin, dg:ModulationBlock ;
+	dg:blockImageOn <artwork/dark-phaser#stereo_on.png> ;
+	dg:blockImageOff <artwork/dark-phaser#stereo_off.png> ;
 	dg:abbreviation "PHA" ;
 	doap:name "Pharos Phaser" ;
 	doap:developer [

@@ -27,3 +27,7 @@ We follow the intentions of the original authors and keep the license from the o
 
 For plugins, check the header on the C++ file or the `doap:license` in the LV2 ttl for licensing information.  
 For non-plugin code check the `LICENSE.txt` file in each folder.
+
+Image assets under `<plugin-name>.lv2/assets/` are licensed separately under
+Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+International, see `<plugin-name>.lv2/assets/LICENSE`.
